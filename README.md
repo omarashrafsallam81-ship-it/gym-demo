@@ -1,54 +1,62 @@
 # حديد — gym landing page (demo)
 
-A fictional gym in Zagazig, built as a work sample: Arabic RTL, mobile first, plain
-HTML/CSS/JS, no build step, no frameworks.
+A fictional gym in Al Yasmin, Riyadh, built as a work sample: Arabic RTL with an English
+switch, mobile first, plain HTML/CSS/JS, no build step, no frameworks.
 
 Live: https://omarashrafsallam81-ship-it.github.io/gym-demo/
 
 ## What is on the page
 
-- **Hero** — full-screen photograph of the training floor, headline, one button to the plans.
-- **الباقات** — four plans set as oversized numerals with a one-line description each.
-  Picking a plan highlights it and opens a bar at the bottom with the plan written out;
-  the button there opens WhatsApp with that plan in the message.
-- **الصالة الحرة** — full-bleed photograph with a caption bar over it.
-- **جدول الحصص** — the week as a printed programme: every day is listed with its classes,
-  time and coach, day names set sideways in the margin.
-- **Pull quote** — one line of type, no image.
-- **المدربين** — a strip of portraits that runs off the right edge, each with its caption over the photo.
-- **من الجيم** — photographs full-bleed with captions, and a two-up pair.
-- **المكان والمواعيد** — opening hours with today's row marked and a live "open now" line in
-  Cairo time, an OpenStreetMap embed with a directions link, phone and WhatsApp, and two notes
-  (first visit, freezing a membership).
+- **Hero** — full-bleed training photograph, the headline "الحديد / لا يكذب" set very large,
+  one supporting line, two buttons (free trial on WhatsApp, jump to plans), and three figures
+  under a hairline.
+- **Diagonal band** — the free-trial offer, cut on a slant in the accent colour.
+- **Numbers** — 1,840 members, 420 sqm, 38 classes a week, founded 2018, set oversized.
+- **الباقات** — four memberships side by side (399 / 1,050 / 1,890 / 3,290 SAR). Choosing one
+  fills the fixed bar at the bottom and builds the WhatsApp message with the plan name and price.
+- **الحصص** — a seven-day timetable, two classes a day, 12 members per class.
+- **المدربون** — four coaches with their certifications.
+- **من الصالة** — a three-photo gallery.
+- **كلام المشتركين** — two member quotes.
+- **المكان والمواعيد** — hours with today's row marked and a live open/closed line computed in
+  Cairo time, address, phone, WhatsApp, first-visit and freezing notes, and an OpenStreetMap embed.
+- **Footer** — address, phone, hours, social, and the design credit.
+- **EN switch** in the top bar flips the whole page to English, including the join bar, then back.
 
 ## Files
 
 | File | What it holds |
 | --- | --- |
 | `index.html` | all the content and markup |
-| `styles.css` | the whole design (colours are CSS variables at the top) |
-| `app.js` | WhatsApp links, the plan picker and bottom bar, the open-now line |
-| `fonts/` | Alexandria (display and numerals) and IBM Plex Sans Arabic (body), self-hosted woff2, Arabic + Latin subsets |
+| `styles.css` | the whole design; colours and spacing are CSS variables at the top |
+| `app.js` | WhatsApp links, the plan picker and join bar, the open-now line, the AR/EN dictionary |
+| `fonts/` | IBM Plex Sans Arabic, self-hosted woff2, Arabic + Latin subsets |
 | `img/` | photographs |
 
 ## What to change per client
 
-1. **WhatsApp number** — `201000000000` appears in `index.html` (header CTA target, hero button,
-   contact block, footer, the join bar's fallback href) and once in `app.js` (`var WA`).
-2. **Phone number** — `010 0000 0000` and `tel:+201000000000` in the contact block and footer.
-3. **Name and title** — `حديد`, the `<title>`, the meta description, the hero headline.
-4. **Plans** — one `<li class="plan">` per plan. `data-plan` and `data-price` are what go into the
-   WhatsApp message; the big numeral and the small line are plain text inside the item.
-5. **Timetable** — one `<div class="tt__day">` per day, each with its `<span class="tt__label">`
-   and its rows (time, class, coach).
-6. **Coaches** — one `<li class="coach">` per trainer: photo, name, specialty.
-7. **Hours** — the `HOURS` object in `app.js` (24h values, keyed 0 = Sunday … 6 = Saturday) and the
-   matching rows in the hours list in `index.html`.
-8. **Location** — the `bbox` and `marker` in the map iframe, and the coordinates in the
-   Google Maps link, both in `index.html`.
-9. **Notes** — the `.notes` block near the bottom (first visit, freezing).
-10. **Photos** — drop replacements in `img/` with the same file names.
+1. **WhatsApp number** — `966500000000` appears in `index.html` (top bar, hero, diagonal band,
+   contact, footer) and once in `app.js` (`var WA`). Replace every one.
+2. **Phone number** — `011 000 0000` and `tel:+966110000000` in the contact block and footer.
+3. **Name** — `حديد` in the `<title>`, the meta description, the top bar, the footer, and as the
+   `'حديد'` key in the English dictionary in `app.js`.
+4. **Plans** — one `<article class="plan">` per membership: `data-plan` and `data-price` are what
+   go into the WhatsApp message, `.plan__price` is what is shown, `.plan__what` is the one-line
+   description. Add or remove cards freely; they scroll sideways on a phone.
+5. **Timetable** — one `.tt__day` block per day, each with a `<b>` day name and a list of
+   `class + time` spans.
+6. **Coaches** — one `.coach` block per person: photo, name, certification, speciality.
+7. **Hours** — the `HOURS` object in `app.js` (24-hour values, keyed 0 = Sunday … 6 = Saturday)
+   and the matching rows in `index.html`.
+8. **Location** — the `bbox` and `marker` in the map iframe and the coordinates in the Google Maps
+   link, both in `index.html`.
+9. **Photos** — replace files in `img/` keeping the same names (`i-hero.jpg` is the hero,
+   `t1`–`t4` are the coaches, `g1`–`g3` the gallery).
+10. **English** — `app.js` holds one dictionary, Arabic string to English string. Any Arabic text
+    you change in `index.html` needs its entry updated there too, otherwise the switch leaves that
+    line in Arabic. The lookup ignores punctuation and spacing, so small punctuation edits are safe.
 
-## Photos
+## Photos and fonts
 
-All photos are from Pexels (free to use, no attribution required).
+All photographs are from Pexels (free to use, no attribution required). Fonts are IBM Plex Sans
+Arabic from Google Fonts, self-hosted so the page needs no third-party request.
