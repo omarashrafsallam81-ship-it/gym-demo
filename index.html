@@ -3,242 +3,247 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حديد — صالة حديد في الرياض</title>
-<meta name="description" content="حديد: صالة تدريب في حي الياسمين بالرياض. باقات شهرية وسنوية، جدول الحصص، المدربون، ومواعيد العمل. اختر باقتك وأكمل على واتساب.">
-<meta name="theme-color" content="#0b0b0d">
-<link rel="preload" href="fonts/alex-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<title>حديد — صالة تدريب في الرياض</title>
+<meta name="description" content="حديد: صالة تدريب في حي الياسمين، الرياض. 400 متر، 6 بارات، 38 حصة في الأسبوع، وباقات من 399 ريال. جلسة تجريبية مجانية وحصص بـ12 مشتركًا.">
+<meta name="theme-color" content="#0A0A0A">
 <link rel="preload" href="fonts/plex-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-500-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/i-hero.jpg">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
-<header class="head">
-  <div class="wrap head__in">
-    <a class="brand" href="#top">
-      <span class="brand__name">حديد</span>
-      <span class="brand__sub">الرياض — حي الياسمين</span>
-    </a>
-    <a class="head__cta" href="#plans">الباقات</a>
-    <button class="lang" id="langBtn" type="button" aria-pressed="false">EN</button>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A7.6 7.6 0 1 1 8 18.6L4 20Z"/><path d="M9.2 9.4c.3 2 2.2 3.9 4.2 4.2.6.1 1.1-.3 1.1-.9v-.6l-1.6-.7-.8.8a5 5 0 0 1-1.6-1.6l.8-.8-.7-1.6h-.6c-.6 0-1 .5-.8 1.2Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.6 4-2 1.6a12 12 0 0 0 5.8 5.8l1.6-2 4 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></symbol>
+</svg>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="bar__in">
+      <a class="brand" href="#top">
+        <i aria-hidden="true"></i>
+        <span><b>حديد</b><span>صالة تدريب — الرياض</span></span>
+      </a>
+      <nav class="bar__nav" aria-label="أقسام الصفحة">
+        <a href="#floor">الصالة</a>
+        <a href="#plans">الباقات</a>
+        <a href="#classes">الحصص</a>
+        <a href="#coaches">المدربون</a>
+        <a href="#visit">المكان</a>
+      </nav>
+      <div class="bar__side">
+        <button class="lang" id="langBtn" type="button" aria-pressed="false" aria-label="English">EN</button>
+        <a class="bar__cta" href="https://wa.me/966500000000" data-wa="general">جلسة تجريبية</a>
+      </div>
+    </div>
+    <div class="bar__strip" aria-hidden="true">
+      <a href="#floor">الصالة</a><a href="#plans">الباقات</a><a href="#classes">الحصص</a><a href="#coaches">المدربون</a><a href="#visit">المكان</a>
+    </div>
   </div>
 </header>
 
-<main>
+<main id="top">
 
-  <section class="hero" id="top">
-    <div class="hero__bg">
-      <img src="img/i-hero.jpg" alt="أرضية التدريب: بارات وأثقال حديد" width="1600" height="1067">
-    </div>
+  <section class="hero">
+    <img class="hero__img" src="img/i-hero.jpg" alt="صالة حديد: بارات ودمبل وأرضية مطاطية" width="1600" height="1067">
+    <div class="hero__veil"></div>
     <div class="hero__in wrap">
-      <p class="label">حي الياسمين · الرياض</p>
-      <h1>صالة حديد<br>منذ 2018</h1>
-      <p class="hero__lede">الصالة في حي الياسمين، الدور الأول. 400 متر، 6 بارات، ودمبل حتى 40 كيلو. نستقبل 12 مشتركًا في الحصة الواحدة حتى لا ينتظر أحد على الجهاز.</p>
-      <div class="hero__actions">
-        <a class="btn" href="#plans">اختر باقتك</a>
-        <a class="btn-quiet" href="#timetable">جدول الحصص</a>
+      <p class="kicker">الرياض — حي الياسمين</p>
+      <h1>الحديد<em>لا يكذب</em></h1>
+      <p class="hero__lede">400 متر في حي الياسمين، 6 بارات، ودمبل حتى 40 كيلو. 12 مشتركًا في الحصة، حتى لا ينتظر أحد على الجهاز.</p>
+      <div class="hero__acts">
+        <a class="btn" href="https://wa.me/966500000000" data-wa="general">احجز جلسة تجريبية</a>
+        <a class="btn btn--ghost" href="#plans">شوف الباقات</a>
+      </div>
+      <div class="hero__nums">
+        <div><b>1,840</b><span>عضو مشترك</span></div>
+        <div><b>38</b><span>حصة في الأسبوع</span></div>
+        <div><b>7</b><span>مدربين معتمدين</span></div>
       </div>
     </div>
   </section>
 
-  <section id="plans" class="section">
+  <div class="diag">
+    <div class="wrap">
+      <div class="diag__in">
+        <div>
+          <h2>جلسة تجريبية مجانية</h2>
+          <p>وأول 7 أيام استرداد كامل، دون أسئلة.</p>
+        </div>
+        <a href="https://wa.me/966500000000" data-wa="general">احجز الآن</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="bignums" id="floor">
+    <div class="wrap">
+      <div class="bignums__in">
+        <div><b>1,840</b><span>عضو مشترك</span></div>
+        <div><b>420</b><span>متر مربع</span></div>
+        <div><b>38</b><span>حصة في الأسبوع</span></div>
+        <div><b>2018</b><span>سنة التأسيس</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="plans">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="num">01</span>الباقات</h2>
+        <h2>الباقات</h2>
         <p>دفع مرة واحدة · دون تجديد تلقائي</p>
       </div>
-
-      <ul class="plans">
-        <li class="plan" data-plan="شهر" data-price="399">
-          <div class="plan__fig"><span class="plan__num">399</span><span class="plan__cur">ريال</span></div>
-          <div class="plan__body">
-            <h3>شهر</h3>
-            <p>صالة حرة وخزانة، دون حصص</p>
-          </div>
+      <div class="plans">
+        <article class="plan" data-plan="شهر" data-price="399">
+          <div class="plan__top"><span class="plan__name">شهر</span></div>
+          <div class="plan__price">399<small>ريال</small></div>
+          <p class="plan__what">صالة حرة وخزانة، دون حصص.</p>
           <button class="plan__pick" type="button" aria-pressed="false">اختر</button>
-        </li>
-        <li class="plan" data-plan="3 شهور" data-price="1050">
-          <div class="plan__fig"><span class="plan__num">1050</span><span class="plan__cur">ريال</span></div>
-          <div class="plan__body">
-            <h3>3 شهور</h3>
-            <p>صالة حرة وجميع الحصص الجماعية</p>
-          </div>
+        </article>
+        <article class="plan" data-plan="3 شهور" data-price="1050">
+          <div class="plan__top"><span class="plan__name">3 شهور</span></div>
+          <div class="plan__price">1,050<small>ريال</small></div>
+          <p class="plan__what">صالة حرة وجميع الحصص الجماعية.</p>
           <button class="plan__pick" type="button" aria-pressed="false">اختر</button>
-        </li>
-        <li class="plan" data-plan="6 شهور" data-price="1890">
-          <div class="plan__fig"><span class="plan__num">1890</span><span class="plan__cur">ريال</span></div>
-          <div class="plan__body">
-            <h3>6 شهور</h3>
-            <p>إضافة إلى تحليل جسم كل 5 أسابيع مع الكابتن خالد</p>
-          </div>
+        </article>
+        <article class="plan" data-plan="6 شهور" data-price="1890">
+          <div class="plan__top"><span class="plan__name">6 شهور</span></div>
+          <div class="plan__price">1,890<small>ريال</small></div>
+          <p class="plan__what">إضافة إلى تحليل جسم كل 5 أسابيع مع الكابتن خالد.</p>
           <button class="plan__pick" type="button" aria-pressed="false">اختر</button>
-        </li>
-        <li class="plan" data-plan="سنة" data-price="3290">
-          <div class="plan__fig"><span class="plan__num">3290</span><span class="plan__cur">ريال</span></div>
-          <div class="plan__body">
-            <h3>سنة</h3>
-            <p>إضافة إلى 4 حصص شخصية وتجميد شهر</p>
-          </div>
+        </article>
+        <article class="plan" data-plan="سنة" data-price="3290">
+          <div class="plan__top"><span class="plan__name">سنة</span></div>
+          <div class="plan__price">3,290<small>ريال</small></div>
+          <p class="plan__what">إضافة إلى 4 حصص شخصية وتجميد شهر.</p>
           <button class="plan__pick" type="button" aria-pressed="false">اختر</button>
-        </li>
-      </ul>
+        </article>
+      </div>
+      <p class="plans__note">12 مشتركًا في الحصة · الحصص الجماعية من باقة 3 شهور</p>
     </div>
   </section>
 
-  <figure class="band band--tall">
-    <img src="img/g6.jpg" alt="أرضية الجيم والبارات" loading="lazy" width="700" height="1050">
-    <figcaption class="band__cap"><b>الصالة الحرة</b><span>400 متر · 6 بارات</span></figcaption>
-  </figure>
-
-  <section id="timetable" class="section">
+  <section class="section" id="classes">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="num">02</span>جدول الحصص</h2>
-        <p>12 مشترك في الحصة · الحصص من باقة 3 شهور</p>
+        <h2>الحصص</h2>
+        <p>38 حصة في الأسبوع · 12 مشتركًا في الحصة</p>
       </div>
-
       <div class="tt">
-        <div class="tt__day">
-          <span class="tt__label">السبت</span>
-          <div class="tt__row"><span class="tt__time">7:00 ص</span><span class="tt__name">كروس فيت</span><span class="tt__coach">نورة العتيبي</span></div>
-          <div class="tt__row"><span class="tt__time">5:00 م</span><span class="tt__name">حديد وباور ليفتنج</span><span class="tt__coach">خالد الحربي</span></div>
-          <div class="tt__row"><span class="tt__time">8:00 م</span><span class="tt__name">بوكس</span><span class="tt__coach">فهد القحطاني</span></div>
+        <div class="tt__day"><b>السبت</b><div class="tt__list"><span>كروس فيت <i>7:00 ص</i></span><span>حديد وباور ليفتنج <i>6:00 م</i></span></div></div>
+        <div class="tt__day"><b>الأحد</b><div class="tt__list"><span>بوكس <i>8:00 ص</i></span><span>تمدد ويوجا <i>7:00 م</i></span></div></div>
+        <div class="tt__day"><b>الاثنين</b><div class="tt__list"><span>كروس فيت <i>7:00 ص</i></span><span>حديد وباور ليفتنج <i>6:00 م</i></span></div></div>
+        <div class="tt__day"><b>الثلاثاء</b><div class="tt__list"><span>تحدي 45 دقيقة <i>8:00 ص</i></span><span>بوكس <i>8:30 م</i></span></div></div>
+        <div class="tt__day"><b>الأربعاء</b><div class="tt__list"><span>كروس فيت <i>7:00 ص</i></span><span>تمدد ويوجا <i>7:00 م</i></span></div></div>
+        <div class="tt__day"><b>الخميس</b><div class="tt__list"><span>حديد وباور ليفتنج <i>7:00 م</i></span><span>تحدي 45 دقيقة <i>9:00 م</i></span></div></div>
+        <div class="tt__day"><b>الجمعة</b><div class="tt__list"><span>صالة حرة <i>2:00 م</i></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="coaches">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>المدربون</h2>
+        <p>كل مدرب بشهادته</p>
+      </div>
+      <div class="coaches">
+        <div class="coach">
+          <figure><img src="img/t1.jpg" alt="الكابتن خالد الحربي" loading="lazy" width="640" height="960"></figure>
+          <h3>خالد الحربي</h3>
+          <p class="cert">NSCA-CSCS</p>
+          <p>كروس فيت ولياقة</p>
         </div>
-        <div class="tt__day">
-          <span class="tt__label">الأحد</span>
-          <div class="tt__row"><span class="tt__time">7:00 ص</span><span class="tt__name">كروس فيت</span><span class="tt__coach">نورة العتيبي</span></div>
-          <div class="tt__row"><span class="tt__time">6:00 م</span><span class="tt__name">تمدد ويوجا</span><span class="tt__coach">ريم الشمري</span></div>
-          <div class="tt__row"><span class="tt__time">8:30 م</span><span class="tt__name">تحدي 45 دقيقة</span><span class="tt__coach">خالد الحربي</span></div>
+        <div class="coach">
+          <figure><img src="img/t2.jpg" alt="الكابتن نورة العتيبي" loading="lazy" width="640" height="960"></figure>
+          <h3>نورة العتيبي</h3>
+          <p class="cert">NASM-CPT</p>
+          <p>بوكس وتحمّل</p>
         </div>
-        <div class="tt__day">
-          <span class="tt__label">الاثنين</span>
-          <div class="tt__row"><span class="tt__time">8:00 ص</span><span class="tt__name">حديد وباور ليفتنج</span><span class="tt__coach">خالد الحربي</span></div>
-          <div class="tt__row"><span class="tt__time">7:00 م</span><span class="tt__name">كروس فيت</span><span class="tt__coach">نورة العتيبي</span></div>
-          <div class="tt__row"><span class="tt__time">9:00 م</span><span class="tt__name">بوكس</span><span class="tt__coach">فهد القحطاني</span></div>
+        <div class="coach">
+          <figure><img src="img/t3.jpg" alt="الكابتن فهد القحطاني" loading="lazy" width="640" height="960"></figure>
+          <h3>فهد القحطاني</h3>
+          <p class="cert">ISSA-CPT</p>
+          <p>الحديد والباور ليفتنج</p>
         </div>
-        <div class="tt__day">
-          <span class="tt__label">الثلاثاء</span>
-          <div class="tt__row"><span class="tt__time">7:00 ص</span><span class="tt__name">تمدد ويوجا</span><span class="tt__coach">ريم الشمري</span></div>
-          <div class="tt__row"><span class="tt__time">6:00 م</span><span class="tt__name">تحدي 45 دقيقة</span><span class="tt__coach">خالد الحربي</span></div>
-          <div class="tt__row"><span class="tt__time">8:00 م</span><span class="tt__name">كروس فيت</span><span class="tt__coach">نورة العتيبي</span></div>
-        </div>
-        <div class="tt__day">
-          <span class="tt__label">الأربعاء</span>
-          <div class="tt__row"><span class="tt__time">8:00 ص</span><span class="tt__name">كروس فيت</span><span class="tt__coach">نورة العتيبي</span></div>
-          <div class="tt__row"><span class="tt__time">7:00 م</span><span class="tt__name">بوكس</span><span class="tt__coach">فهد القحطاني</span></div>
-          <div class="tt__row"><span class="tt__time">9:00 م</span><span class="tt__name">حديد وباور ليفتنج</span><span class="tt__coach">خالد الحربي</span></div>
-        </div>
-        <div class="tt__day">
-          <span class="tt__label">الخميس</span>
-          <div class="tt__row"><span class="tt__time">7:00 ص</span><span class="tt__name">تحدي 45 دقيقة</span><span class="tt__coach">خالد الحربي</span></div>
-          <div class="tt__row"><span class="tt__time">6:00 م</span><span class="tt__name">كروس فيت</span><span class="tt__coach">نورة العتيبي</span></div>
-          <div class="tt__row"><span class="tt__time">8:30 م</span><span class="tt__name">تمدد ويوجا</span><span class="tt__coach">ريم الشمري</span></div>
-        </div>
-        <div class="tt__day">
-          <span class="tt__label">الجمعة</span>
-          <div class="tt__row"><span class="tt__time">4:00 م</span><span class="tt__name">صالة حرة</span><span class="tt__coach">مفتوحة</span></div>
-          <div class="tt__row"><span class="tt__time">7:00 م</span><span class="tt__name">بوكس</span><span class="tt__coach">فهد القحطاني</span></div>
+        <div class="coach">
+          <figure><img src="img/t4.jpg" alt="الكابتن ريم الشمري" loading="lazy" width="640" height="853"></figure>
+          <h3>ريم الشمري</h3>
+          <p class="cert">RYT-500</p>
+          <p>يوجا وتمدد</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="quote">
-    <div class="wrap">
-      <blockquote>الحديد<br>لا يكذب<em>.</em></blockquote>
-      <p>ثمانية أسابيع من العمل الجدي تفرق أكثر من سنة كلام. نقيس كل 5 أسابيع، والرقم يظهر على الورق قبل المرآة.</p>
-    </div>
-  </section>
-
-  <section id="coaches" class="section">
+  <section class="section" id="inside">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="num">03</span>المدربين</h2>
-        <p>4 مدربين · كل واحد بشهادته</p>
+        <h2>من الصالة</h2>
+        <p>420 متر · 6 بارات</p>
+      </div>
+      <div class="gal">
+        <figure><img src="img/g1.jpg" alt="أرضية الأثقال والبارات" loading="lazy" width="700" height="467"><figcaption>أرضية الأثقال — 6 بارات</figcaption></figure>
+        <figure><img src="img/g2.jpg" alt="منطقة الكارديو" loading="lazy" width="700" height="467"><figcaption>منطقة الكارديو</figcaption></figure>
+        <figure><img src="img/g3.jpg" alt="منطقة الحصص الجماعية" loading="lazy" width="700" height="467"><figcaption>منطقة الحصص — 12 مشتركًا</figcaption></figure>
       </div>
     </div>
-    <ul class="coaches">
-      <li class="coach">
-        <div class="coach__img">
-          <img src="img/t1.jpg" alt="خالد الحربي" loading="lazy" width="640" height="960">
-          <div class="coach__cap"><h3>خالد الحربي</h3><p>حديد وباور ليفتنج</p></div>
-        </div>
-      </li>
-      <li class="coach">
-        <div class="coach__img">
-          <img src="img/t2.jpg" alt="نورة العتيبي" loading="lazy" width="640" height="960">
-          <div class="coach__cap"><h3>نورة العتيبي</h3><p>كروس فيت ولياقة</p></div>
-        </div>
-      </li>
-      <li class="coach">
-        <div class="coach__img">
-          <img src="img/t3.jpg" alt="فهد القحطاني" loading="lazy" width="640" height="960">
-          <div class="coach__cap"><h3>فهد القحطاني</h3><p>بوكس وتحمّل</p></div>
-        </div>
-      </li>
-      <li class="coach">
-        <div class="coach__img">
-          <img src="img/t4.jpg" alt="ريم الشمري" loading="lazy" width="640" height="853">
-          <div class="coach__cap"><h3>ريم الشمري</h3><p>يوجا وتمدد</p></div>
-        </div>
-      </li>
-    </ul>
   </section>
 
-  <section id="gallery" class="section">
+  <section class="section" id="words">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="num">04</span>من الجيم</h2>
+        <h2>كلام المشتركين</h2>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>«اشتركت 3 شهور ونزلت 9 كيلو، والتحليل كل 5 أسابيع خلاني أشوف الفرق على الورق قبل المرآة.»</p>
+          <footer>سلطان العتيبي — الرياض</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>«الحصة 12 مشتركًا، فالمدرب بيصحّح الحركة كلها مش نصها. ده اللي فرق معايا في الظهر.»</p>
+          <footer>لمى الدوسري — الرياض</footer>
+        </blockquote>
       </div>
     </div>
-    <figure class="band band--wide">
-      <img src="img/g2.jpg" alt="حصة جماعية على الحصير" loading="lazy" width="700" height="467">
-      <figcaption class="band__cap"><b>حصص جماعية</b><span>12 مشترك في الحصة</span></figcaption>
-    </figure>
-    <ul class="wall__pair">
-      <li><img src="img/g3.jpg" alt="تمدد بعد التمرين" loading="lazy" width="700" height="467"></li>
-      <li><img src="img/g4.jpg" alt="دمبلز على الأرض" loading="lazy" width="700" height="467"></li>
-    </ul>
-    <figure class="band band--wide">
-      <img src="img/g1.jpg" alt="صالة الأثقال" loading="lazy" width="700" height="467">
-      <figcaption class="band__cap"><b>صالة الأثقال</b><span>من 6 ص لـ 11:30 م</span></figcaption>
-    </figure>
   </section>
 
-  <section id="visit" class="section">
+  <section class="section" id="visit">
     <div class="wrap">
       <div class="sec-head">
-        <h2><span class="num">05</span>المكان والمواعيد</h2>
+        <h2>المكان والمواعيد</h2>
         <p>حي الياسمين، الرياض</p>
       </div>
-
       <p class="openstate" id="openState" aria-live="polite">
-        <span class="dot" aria-hidden="true"></span><span id="openText">بنشوف المواعيد…</span>
+        <span class="dot" aria-hidden="true"></span><span id="openText">نقرأ المواعيد…</span>
       </p>
-
-      <div class="hours" id="hours">
-        <div class="hours__row" data-day="6"><span>السبت</span><span>6 ص — 11:30 م</span></div>
-        <div class="hours__row" data-day="0"><span>الأحد</span><span>6 ص — 11:30 م</span></div>
-        <div class="hours__row" data-day="1"><span>الاثنين</span><span>6 ص — 11:30 م</span></div>
-        <div class="hours__row" data-day="2"><span>الثلاثاء</span><span>6 ص — 11:30 م</span></div>
-        <div class="hours__row" data-day="3"><span>الأربعاء</span><span>6 ص — 11:30 م</span></div>
-        <div class="hours__row" data-day="4"><span>الخميس</span><span>6 ص — 11:30 م</span></div>
-        <div class="hours__row" data-day="5"><span>الجمعة</span><span>2 م — 11:30 م</span></div>
-      </div>
-
-      <div class="map">
-        <iframe title="خريطة موقع الصالة في الرياض" src="https://www.openstreetmap.org/export/embed.html?bbox=46.6290%2C24.8210%2C46.6490%2C24.8350&amp;layer=mapnik&amp;marker=24.8281%2C46.6393" loading="lazy"></iframe>
-        <a class="map__link" href="https://www.google.com/maps/search/?api=1&amp;query=24.8281,46.6393" target="_blank" rel="noopener">افتح في خرائط جوجل</a>
-      </div>
-
-      <div class="contact">
-        <a href="tel:+966110000000" dir="ltr">011 000 0000</a>
-        <a href="https://wa.me/966500000000" data-wa="general">واتساب</a>
-      </div>
-
-      <div class="notes">
-        <p><strong>أول زيارة</strong>60 ريالًا، تُخصم من الاشتراك إذا اشتركت في اليوم نفسه.</p>
-        <p><strong>التجميد</strong>أسبوعان في السنة دون رسوم، وأكثر من ذلك بتقرير طبي.</p>
+      <div class="visit">
+        <div>
+          <div class="hours" id="hours">
+            <div class="hours__row" data-day="6"><span>السبت</span><span>6 ص — 11:30 م</span></div>
+            <div class="hours__row" data-day="0"><span>الأحد</span><span>6 ص — 11:30 م</span></div>
+            <div class="hours__row" data-day="1"><span>الاثنين</span><span>6 ص — 11:30 م</span></div>
+            <div class="hours__row" data-day="2"><span>الثلاثاء</span><span>6 ص — 11:30 م</span></div>
+            <div class="hours__row" data-day="3"><span>الأربعاء</span><span>6 ص — 11:30 م</span></div>
+            <div class="hours__row" data-day="4"><span>الخميس</span><span>6 ص — 11:30 م</span></div>
+            <div class="hours__row" data-day="5"><span>الجمعة</span><span>2 م — 11:30 م</span></div>
+          </div>
+          <p class="addr">حي الياسمين، الرياض — الدور الأول، مقابل حديقة الحي.</p>
+          <div class="contact-list">
+            <a href="tel:+966110000000" dir="ltr"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>011 000 0000</a>
+            <a href="https://wa.me/966500000000" data-wa="general"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>واتساب</a>
+          </div>
+          <div class="notes">
+            <p><strong>أول زيارة</strong><span>60 ريالًا، تُخصم من الاشتراك إذا اشتركت في اليوم نفسه.</span></p>
+            <p><strong>التجميد</strong><span>أسبوعان في السنة دون رسوم، وأكثر من ذلك بتقرير طبي.</span></p>
+          </div>
+        </div>
+        <div class="map">
+          <iframe title="خريطة موقع الصالة في حي الياسمين" src="https://www.openstreetmap.org/export/embed.html?bbox=46.6280%2C24.8180%2C46.6520%2C24.8380&amp;layer=mapnik&amp;marker=24.8281%2C46.6393" loading="lazy"></iframe>
+          <a class="map__link" href="https://www.google.com/maps/search/?api=1&amp;query=24.8281,46.6393" target="_blank" rel="noopener">افتح في خرائط جوجل</a>
+        </div>
       </div>
     </div>
   </section>
@@ -247,19 +252,50 @@
 
 <footer class="foot">
   <div class="wrap">
-    <p class="foot__brand">حديد — صالة تدريب</p>
-    <p>حي الياسمين، الرياض · <a href="tel:+966110000000" dir="ltr">011 000 0000</a></p>
-    <p class="foot__credit">صفحة تجريبية · تصميم وتنفيذ <a href="https://wa.me/201011475935" target="_blank" rel="noopener">عمر سلام</a></p>
+    <div class="foot__grid">
+      <div>
+        <p class="foot__brand">حديد</p>
+        <p>صالة تدريب في حي الياسمين، الرياض. 420 متر، 6 بارات، وحصص بـ12 مشتركًا.</p>
+      </div>
+      <div>
+        <h3>الصفحة</h3>
+        <ul>
+          <li><a href="#plans">الباقات</a></li>
+          <li><a href="#classes">الحصص</a></li>
+          <li><a href="#coaches">المدربون</a></li>
+          <li><a href="#visit">المكان</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <ul>
+          <li>حي الياسمين، الرياض</li>
+          <li><a href="tel:+966110000000" dir="ltr">011 000 0000</a></li>
+          <li><a href="https://wa.me/966500000000" data-wa="general">واتساب</a></li>
+          <li><a href="#" aria-label="إنستجرام (رابط تجريبي)">إنستجرام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>المواعيد</h3>
+        <ul>
+          <li>السبت — الخميس: 6 ص — 11:30 م</li>
+          <li>الجمعة: 2 م — 11:30 م</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=24.8281,46.6393" target="_blank" rel="noopener">الموقع على الخريطة</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot__bar">
+      <span>حديد — صالة تدريب · صفحة تجريبية</span>
+      <span>تصميم وتنفيذ <a href="https://wa.me/201011475935" target="_blank" rel="noopener">عمر سلام</a></span>
+    </div>
   </div>
 </footer>
 
-<div class="joinbar" id="joinBar" hidden>
-  <div class="joinbar__in">
-    <p id="joinText">اختر باقة</p>
-    <a class="joinbar__btn" id="joinBtn" href="https://wa.me/966500000000">أكمل على واتساب</a>
-  </div>
+<div class="join" id="joinBar" hidden>
+  <p id="joinText">اختر باقة</p>
+  <a id="joinBtn" href="https://wa.me/966500000000">أكمل على واتساب</a>
 </div>
 
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=5" defer></script>
 </body>
 </html>
