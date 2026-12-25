@@ -33,31 +33,50 @@
   var barText = document.getElementById('joinText');
   var barBtn = document.getElementById('joinBtn');
 
+  var PLAN_EN = { 'شهر': 'One month', '3 شهور': 'Three months', '6 شهور': 'Six months', 'سنة': 'One year' };
+  var current = null;
+
+  function renderBar() {
+    if (!current || !bar) return;
+    var name = current.getAttribute('data-plan');
+    var price = current.getAttribute('data-price');
+    var en = document.documentElement.lang === 'en';
+    barText.innerHTML = en
+      ? 'Plan <b>' + (PLAN_EN[name] || name) + '</b> · ' + price + ' SAR'
+      : 'باقة <b>' + name + '</b> · ' + price + ' ريال';
+    openWa(barBtn, 'السلام عليكم، أرغب في الاشتراك في ' + SHOP + ' بباقة ' + name + ' (' + price + ' ريال)');
+  }
+
   function pick(plan) {
-    var name = plan.getAttribute('data-plan');
-    var price = plan.getAttribute('data-price');
+    current = plan;
+    var en = document.documentElement.lang === 'en';
 
     plans.forEach(function (other) {
       var on = other === plan;
       other.classList.toggle('is-on', on);
       var btn = other.querySelector('.plan__pick');
       if (btn) {
-        btn.textContent = on ? 'مختارة' : 'اختر';
+        btn.textContent = on ? (en ? 'Chosen' : 'مختارة') : (en ? 'Choose' : 'اختر');
         btn.setAttribute('aria-pressed', on ? 'true' : 'false');
       }
     });
 
-    if (barText) {
-      barText.innerHTML = 'باقة <b>' + name + '</b> · ' + price + ' ريال';
-    }
-    if (barBtn) {
-      openWa(barBtn, 'السلام عليكم، أرغب في الاشتراك في ' + SHOP + ' بباقة ' + name + ' (' + price + ' ريال)');
-    }
-    if (bar) {
-      bar.hidden = false;
-      document.body.style.paddingBottom = bar.offsetHeight + 'px';
-    }
+    renderBar();
+    bar.hidden = false;
+    document.body.style.paddingBottom = bar.offsetHeight + 'px';
   }
+
+  window.__refreshJoin = function () {
+    if (!current) return;
+    var en = document.documentElement.lang === 'en';
+    plans.forEach(function (other) {
+      var btn = other.querySelector('.plan__pick');
+      if (!btn) return;
+      var on = other === current;
+      btn.textContent = on ? (en ? 'Chosen' : 'مختارة') : (en ? 'Choose' : 'اختر');
+    });
+    renderBar();
+  };
 
   plans.forEach(function (plan) {
     var btn = plan.querySelector('.plan__pick');
@@ -255,6 +274,7 @@
     btn.setAttribute('aria-pressed', english ? 'true' : 'false');
     btn.setAttribute('aria-label', english ? 'العربية' : 'English');
     if (window.__setLang) window.__setLang(english ? 'en' : 'ar');
+    if (window.__refreshJoin) window.__refreshJoin();
     var barText = document.getElementById('joinText');
     if (barText && barText.textContent.trim() === 'Choose a plan') barText.textContent = 'Choose a plan';
   });
