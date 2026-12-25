@@ -255,10 +255,26 @@
     return nodes;
   }
 
+  // a second index that ignores punctuation, dashes and spacing, so a stray
+  // comma or a different dash between the markup and the dictionary cannot
+  // leave a string untranslated
+  function norm(s) {
+    return s.replace(/[\u200b-\u200f\u00a0\u060c\u061b,.;:\u00b7\u2022\u2013\u2014\-]/g, ' ')
+            .replace(/\s+/g, ' ').trim();
+  }
+  var NORM = {};
+  Object.keys(EN).forEach(function (k) { NORM[norm(k)] = EN[k]; });
+
+  function lookup(s) {
+    if (EN[s] !== undefined) return EN[s];
+    var n = NORM[norm(s)];
+    return n !== undefined ? n : null;
+  }
+
   var nodes = walk();
   nodes.forEach(function (n) {
     var key = n.nodeValue.trim();
-    if (EN[key] !== undefined) saved.push({ node: n, ar: n.nodeValue, key: key });
+    if (lookup(key) !== null) saved.push({ node: n, ar: n.nodeValue, key: key });
   });
 
   var btn = document.getElementById('langBtn');
@@ -269,7 +285,7 @@
     saved.forEach(function (item) {
       var lead = item.ar.match(/^\s*/)[0];
       var tail = item.ar.match(/\s*$/)[0];
-      item.node.nodeValue = lead + (english ? EN[item.key] : item.key) + tail;
+      item.node.nodeValue = lead + (english ? lookup(item.key) : item.key) + tail;
     });
     document.documentElement.lang = english ? 'en' : 'ar';
     document.documentElement.dir = english ? 'ltr' : 'rtl';
